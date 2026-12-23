@@ -1,0 +1,947 @@
+[
+  {
+    "lang": "Hindi",
+    "n": 519,
+    "txt": "तुम बेहद खूबसूरत हो"
+  },
+  {
+    "lang": "Marathi",
+    "n": 398,
+    "txt": "तू खूप सुंदर आहेस"
+  },
+  {
+    "lang": "Punjabi",
+    "n": 325,
+    "txt": "ਤੂੰ ਬਹੁਤ ਸੋਹਣੀ ਏਂ"
+  },
+  {
+    "lang": "Urdu",
+    "n": 325,
+    "txt": "تم بے حد خوبصورت ہو"
+  },
+  {
+    "lang": "Bengali",
+    "n": 280,
+    "txt": "তুমি ভীষণ সুন্দর"
+  },
+  {
+    "lang": "Gujarati",
+    "n": 266,
+    "txt": "તમે ખૂબ જ સુંદર છો"
+  },
+  {
+    "lang": "Telugu",
+    "n": 258,
+    "txt": "నువ్వు చాలా అందంగా ఉన్నావు"
+  },
+  {
+    "lang": "Kannada",
+    "n": 251,
+    "txt": "ನೀನು ತುಂಬಾ ಸುಂದರವಾಗಿದ್ದೀಯ"
+  },
+  {
+    "lang": "Tamil",
+    "n": 251,
+    "txt": "நீ மிகவும் அழகாக இருக்கிறாய்"
+  },
+  {
+    "lang": "Malayalam",
+    "n": 214,
+    "txt": "നീ വളരെ സുന്ദരിയാണ്"
+  },
+  {
+    "lang": "Odia",
+    "n": 162,
+    "txt": "ତୁମେ ବହୁତ ସୁନ୍ଦର"
+  },
+  {
+    "lang": "Assamese",
+    "n": 140,
+    "txt": "তুমি বৰ ধুনীয়া"
+  },
+  {
+    "lang": "Konkani",
+    "n": 125,
+    "txt": "तूं खूब सोबीत आसा"
+  },
+  {
+    "lang": "Nepali",
+    "n": 140,
+    "txt": "तिमी धेरै सुन्दर छौ"
+  },
+  {
+    "lang": "Maithili",
+    "n": 111,
+    "txt": "अहाँ बहुत सुन्दर छी"
+  },
+  {
+    "lang": "Bhojpuri",
+    "n": 133,
+    "txt": "तू बहुत सुंदर बाड़ू"
+  },
+  {
+    "lang": "Rajasthani",
+    "n": 118,
+    "txt": "थे घणा फूटरा हो"
+  },
+  {
+    "lang": "Haryanvi",
+    "n": 111,
+    "txt": "तू घणी सुथरी सै"
+  },
+  {
+    "lang": "Sanskrit",
+    "n": 140,
+    "txt": "त्वम् अतीव सुन्दरी असि"
+  },
+  {
+    "lang": "Kashmiri",
+    "n": 103,
+    "txt": "ژٕ چھکھ واریاہ خوبصورت"
+  },
+  {
+    "lang": "Sindhi",
+    "n": 103,
+    "txt": "تون تمام سهڻي آهين"
+  },
+  {
+    "lang": "Dogri",
+    "n": 89,
+    "txt": "तुस बड़े शैल ओ"
+  },
+  {
+    "lang": "Garhwali",
+    "n": 81,
+    "txt": "तू बड़ी बांदी छै"
+  },
+  {
+    "lang": "Kumaoni",
+    "n": 81,
+    "txt": "तू भली छै"
+  },
+  {
+    "lang": "Tulu",
+    "n": 81,
+    "txt": "ಈ ಮಸ್ತ್ ಪೊರ್ಲು ಉಲ್ಲ"
+  },
+  {
+    "lang": "English",
+    "n": 605,
+    "txt": "You are breathtaking"
+  },
+  {
+    "lang": "French",
+    "n": 443,
+    "txt": "Tu es magnifique"
+  },
+  {
+    "lang": "Spanish",
+    "n": 428,
+    "txt": "Eres hermosa"
+  },
+  {
+    "lang": "Italian",
+    "n": 384,
+    "txt": "Sei bellissima"
+  },
+  {
+    "lang": "Arabic",
+    "n": 369,
+    "txt": "أنتِ رائعة الجمال"
+  },
+  {
+    "lang": "Japanese",
+    "n": 354,
+    "txt": "君は美しい"
+  },
+  {
+    "lang": "Korean",
+    "n": 339,
+    "txt": "넌 정말 아름다워"
+  },
+  {
+    "lang": "Mandarin Chinese",
+    "n": 339,
+    "txt": "你真美"
+  },
+  {
+    "lang": "Portuguese",
+    "n": 325,
+    "txt": "Você é linda"
+  },
+  {
+    "lang": "Russian",
+    "n": 317,
+    "txt": "Ты прекрасна"
+  },
+  {
+    "lang": "German",
+    "n": 302,
+    "txt": "Du bist wunderschön"
+  },
+  {
+    "lang": "Turkish",
+    "n": 288,
+    "txt": "Çok güzelsin"
+  },
+  {
+    "lang": "Persian",
+    "n": 280,
+    "txt": "تو خیلی زیبایی"
+  },
+  {
+    "lang": "Indonesian",
+    "n": 251,
+    "txt": "Kamu sangat cantik"
+  },
+  {
+    "lang": "Vietnamese",
+    "n": 236,
+    "txt": "Em thật xinh đẹp"
+  },
+  {
+    "lang": "Thai",
+    "n": 229,
+    "txt": "คุณสวยมาก"
+  },
+  {
+    "lang": "Polish",
+    "n": 214,
+    "txt": "Jesteś piękna"
+  },
+  {
+    "lang": "Dutch",
+    "n": 207,
+    "txt": "Je bent prachtig"
+  },
+  {
+    "lang": "Ukrainian",
+    "n": 199,
+    "txt": "Ти неймовірна"
+  },
+  {
+    "lang": "Greek",
+    "n": 192,
+    "txt": "Είσαι πανέμορφη"
+  },
+  {
+    "lang": "Swedish",
+    "n": 184,
+    "txt": "Du är vacker"
+  },
+  {
+    "lang": "Norwegian",
+    "n": 170,
+    "txt": "Du er nydelig"
+  },
+  {
+    "lang": "Danish",
+    "n": 170,
+    "txt": "Du er smuk"
+  },
+  {
+    "lang": "Finnish",
+    "n": 170,
+    "txt": "Olet kaunis"
+  },
+  {
+    "lang": "Czech",
+    "n": 162,
+    "txt": "Jsi nádherná"
+  },
+  {
+    "lang": "Hungarian",
+    "n": 162,
+    "txt": "Gyönyörű vagy"
+  },
+  {
+    "lang": "Romanian",
+    "n": 162,
+    "txt": "Ești superbă"
+  },
+  {
+    "lang": "Hebrew",
+    "n": 155,
+    "txt": "את מדהימה"
+  },
+  {
+    "lang": "Swahili",
+    "n": 155,
+    "txt": "Wewe ni mrembo"
+  },
+  {
+    "lang": "Filipino",
+    "n": 155,
+    "txt": "Napakaganda mo"
+  },
+  {
+    "lang": "Malay",
+    "n": 148,
+    "txt": "Awak sangat cantik"
+  },
+  {
+    "lang": "Cantonese",
+    "n": 140,
+    "txt": "你好靚"
+  },
+  {
+    "lang": "Bulgarian",
+    "n": 125,
+    "txt": "Ти си прекрасна"
+  },
+  {
+    "lang": "Serbian",
+    "n": 125,
+    "txt": "Прелепа си"
+  },
+  {
+    "lang": "Croatian",
+    "n": 125,
+    "txt": "Predivna si"
+  },
+  {
+    "lang": "Slovak",
+    "n": 118,
+    "txt": "Si nádherná"
+  },
+  {
+    "lang": "Slovenian",
+    "n": 111,
+    "txt": "Čudovita si"
+  },
+  {
+    "lang": "Lithuanian",
+    "n": 111,
+    "txt": "Tu esi nuostabi"
+  },
+  {
+    "lang": "Latvian",
+    "n": 111,
+    "txt": "Tu esi skaista"
+  },
+  {
+    "lang": "Estonian",
+    "n": 111,
+    "txt": "Sa oled imeline"
+  },
+  {
+    "lang": "Icelandic",
+    "n": 103,
+    "txt": "Þú ert falleg"
+  },
+  {
+    "lang": "Irish",
+    "n": 103,
+    "txt": "Tá tú álainn"
+  },
+  {
+    "lang": "Welsh",
+    "n": 96,
+    "txt": "Rwyt ti'n hardd"
+  },
+  {
+    "lang": "Scottish Gaelic",
+    "n": 96,
+    "txt": "Tha thu brèagha"
+  },
+  {
+    "lang": "Catalan",
+    "n": 118,
+    "txt": "Ets preciosa"
+  },
+  {
+    "lang": "Basque",
+    "n": 103,
+    "txt": "Ederra zara"
+  },
+  {
+    "lang": "Galician",
+    "n": 103,
+    "txt": "Es fermosa"
+  },
+  {
+    "lang": "Afrikaans",
+    "n": 111,
+    "txt": "Jy is pragtig"
+  },
+  {
+    "lang": "Zulu",
+    "n": 111,
+    "txt": "Umuhle kakhulu"
+  },
+  {
+    "lang": "Xhosa",
+    "n": 103,
+    "txt": "Umhle kakhulu"
+  },
+  {
+    "lang": "Yoruba",
+    "n": 103,
+    "txt": "O lẹwa pupọ"
+  },
+  {
+    "lang": "Igbo",
+    "n": 96,
+    "txt": "Ị mara mma"
+  },
+  {
+    "lang": "Hausa",
+    "n": 103,
+    "txt": "Kina da kyau"
+  },
+  {
+    "lang": "Somali",
+    "n": 103,
+    "txt": "Waad qurux badan tahay"
+  },
+  {
+    "lang": "Amharic",
+    "n": 111,
+    "txt": "በጣም ቆንጆ ነሽ"
+  },
+  {
+    "lang": "Tigrinya",
+    "n": 89,
+    "txt": "ብጣዕሚ ጽብቕቲ ኢኺ"
+  },
+  {
+    "lang": "Georgian",
+    "n": 111,
+    "txt": "ულამაზესი ხარ"
+  },
+  {
+    "lang": "Armenian",
+    "n": 111,
+    "txt": "Դու շատ գեղեցիկ ես"
+  },
+  {
+    "lang": "Azerbaijani",
+    "n": 111,
+    "txt": "Çox gözəlsən"
+  },
+  {
+    "lang": "Kazakh",
+    "n": 111,
+    "txt": "Сен өте сұлусың"
+  },
+  {
+    "lang": "Uzbek",
+    "n": 111,
+    "txt": "Sen juda go'zalsan"
+  },
+  {
+    "lang": "Kyrgyz",
+    "n": 96,
+    "txt": "Сен абдан сулуусуң"
+  },
+  {
+    "lang": "Tajik",
+    "n": 96,
+    "txt": "Ту бисёр зебоӣ"
+  },
+  {
+    "lang": "Turkmen",
+    "n": 89,
+    "txt": "Sen örän owadan"
+  },
+  {
+    "lang": "Mongolian",
+    "n": 103,
+    "txt": "Чи үнэхээр үзэсгэлэнтэй"
+  },
+  {
+    "lang": "Tibetan",
+    "n": 89,
+    "txt": "ཁྱེད་རང་མཛེས་པོ་འདུག"
+  },
+  {
+    "lang": "Burmese",
+    "n": 103,
+    "txt": "မင်းအရမ်းလှတယ်"
+  },
+  {
+    "lang": "Lao",
+    "n": 96,
+    "txt": "ເຈົ້າງາມຫຼາຍ"
+  },
+  {
+    "lang": "Sinhala",
+    "n": 111,
+    "txt": "ඔයා හරිම ලස්සනයි"
+  },
+  {
+    "lang": "Pashto",
+    "n": 103,
+    "txt": "ته ډیره ښکلې یې"
+  },
+  {
+    "lang": "Kurdish",
+    "n": 96,
+    "txt": "Tu pir xweşik î"
+  },
+  {
+    "lang": "Bosnian",
+    "n": 96,
+    "txt": "Prelijepa si"
+  },
+  {
+    "lang": "Albanian",
+    "n": 103,
+    "txt": "Je shumë e bukur"
+  },
+  {
+    "lang": "Macedonian",
+    "n": 96,
+    "txt": "Прекрасна си"
+  },
+  {
+    "lang": "Belarusian",
+    "n": 96,
+    "txt": "Ты цудоўная"
+  },
+  {
+    "lang": "Maltese",
+    "n": 81,
+    "txt": "Int sabiħa ħafna"
+  },
+  {
+    "lang": "Luxembourgish",
+    "n": 81,
+    "txt": "Du bass wonnerschéin"
+  },
+  {
+    "lang": "Esperanto",
+    "n": 81,
+    "txt": "Vi estas bela"
+  },
+  {
+    "lang": "Latin",
+    "n": 96,
+    "txt": "Pulcherrima es"
+  },
+  {
+    "lang": "Hawaiian",
+    "n": 89,
+    "txt": "U'i loa 'oe"
+  },
+  {
+    "lang": "Maori",
+    "n": 89,
+    "txt": "He ātaahua koe"
+  },
+  {
+    "lang": "Samoan",
+    "n": 81,
+    "txt": "E te aulelei tele"
+  },
+  {
+    "lang": "Tongan",
+    "n": 74,
+    "txt": "Oku ke faka'ofo'ofa"
+  },
+  {
+    "lang": "Fijian",
+    "n": 74,
+    "txt": "O sa rui totoka"
+  },
+  {
+    "lang": "Tahitian",
+    "n": 70,
+    "txt": "E mea nehenehe oe"
+  },
+  {
+    "lang": "Cebuano",
+    "n": 81,
+    "txt": "Gwapa kaayo ka"
+  },
+  {
+    "lang": "Ilocano",
+    "n": 74,
+    "txt": "Napintas ka unay"
+  },
+  {
+    "lang": "Javanese",
+    "n": 96,
+    "txt": "Sampeyan ayu banget"
+  },
+  {
+    "lang": "Sundanese",
+    "n": 89,
+    "txt": "Anjeun geulis pisan"
+  },
+  {
+    "lang": "Balinese",
+    "n": 77,
+    "txt": "Ragane jegeg sajan"
+  },
+  {
+    "lang": "Malagasy",
+    "n": 81,
+    "txt": "Tsara tarehy ianao"
+  },
+  {
+    "lang": "Shona",
+    "n": 77,
+    "txt": "Wakanaka kwazvo"
+  },
+  {
+    "lang": "Chichewa",
+    "n": 74,
+    "txt": "Ndinu okongola"
+  },
+  {
+    "lang": "Kinyarwanda",
+    "n": 81,
+    "txt": "Uri mwiza cyane"
+  },
+  {
+    "lang": "Kirundi",
+    "n": 70,
+    "txt": "Uri mwiza cane"
+  },
+  {
+    "lang": "Luganda",
+    "n": 77,
+    "txt": "Oli mulungi nnyo"
+  },
+  {
+    "lang": "Oromo",
+    "n": 77,
+    "txt": "Baay'ee bareedda"
+  },
+  {
+    "lang": "Tswana",
+    "n": 70,
+    "txt": "O montle thata"
+  },
+  {
+    "lang": "Sesotho",
+    "n": 70,
+    "txt": "O motle haholo"
+  },
+  {
+    "lang": "Tsonga",
+    "n": 66,
+    "txt": "U sasekile swinene"
+  },
+  {
+    "lang": "Venda",
+    "n": 63,
+    "txt": "Vho naka nga maanda"
+  },
+  {
+    "lang": "Wolof",
+    "n": 74,
+    "txt": "Danga rafet lool"
+  },
+  {
+    "lang": "Bambara",
+    "n": 70,
+    "txt": "I ka cɛ ka ɲi"
+  },
+  {
+    "lang": "Fula",
+    "n": 66,
+    "txt": "Aɗa wooɗi sanne"
+  },
+  {
+    "lang": "Ewe",
+    "n": 66,
+    "txt": "Ènya kpɔ ŋutɔ"
+  },
+  {
+    "lang": "Twi",
+    "n": 74,
+    "txt": "Wo ho yɛ fɛ"
+  },
+  {
+    "lang": "Lingala",
+    "n": 74,
+    "txt": "Ozali kitoko mingi"
+  },
+  {
+    "lang": "Kikuyu",
+    "n": 66,
+    "txt": "Wi mwega muno"
+  },
+  {
+    "lang": "Luo",
+    "n": 66,
+    "txt": "Iber ahinya"
+  },
+  {
+    "lang": "Quechua",
+    "n": 77,
+    "txt": "Ancha sumaqmi kanki"
+  },
+  {
+    "lang": "Guarani",
+    "n": 74,
+    "txt": "Nde porãiterei"
+  },
+  {
+    "lang": "Aymara",
+    "n": 66,
+    "txt": "Suma k'achitawa"
+  },
+  {
+    "lang": "Nahuatl",
+    "n": 70,
+    "txt": "Tlahuel ticualli"
+  },
+  {
+    "lang": "Maya",
+    "n": 66,
+    "txt": "Jach ki'ichpam ech"
+  },
+  {
+    "lang": "Navajo",
+    "n": 63,
+    "txt": "Nizhóní yee'"
+  },
+  {
+    "lang": "Haitian Creole",
+    "n": 77,
+    "txt": "Ou bèl anpil"
+  },
+  {
+    "lang": "Papiamento",
+    "n": 70,
+    "txt": "Bo ta masha bunita"
+  },
+  {
+    "lang": "Jamaican Patois",
+    "n": 74,
+    "txt": "Yuh look real nice"
+  },
+  {
+    "lang": "Corsican",
+    "n": 66,
+    "txt": "Sè bellissima"
+  },
+  {
+    "lang": "Sardinian",
+    "n": 66,
+    "txt": "Ses bella meda"
+  },
+  {
+    "lang": "Sicilian",
+    "n": 70,
+    "txt": "Si troppu bedda"
+  },
+  {
+    "lang": "Venetian",
+    "n": 66,
+    "txt": "Te si bełisima"
+  },
+  {
+    "lang": "Neapolitan",
+    "n": 70,
+    "txt": "Si' troppo bella"
+  },
+  {
+    "lang": "Occitan",
+    "n": 66,
+    "txt": "Sès plan polida"
+  },
+  {
+    "lang": "Breton",
+    "n": 66,
+    "txt": "Kaer-tre out"
+  },
+  {
+    "lang": "Frisian",
+    "n": 66,
+    "txt": "Do bist prachtich"
+  },
+  {
+    "lang": "Faroese",
+    "n": 63,
+    "txt": "Tú ert vøkur"
+  },
+  {
+    "lang": "Sami",
+    "n": 63,
+    "txt": "Don leat čáppa"
+  },
+  {
+    "lang": "Scots",
+    "n": 66,
+    "txt": "Ye're bonnie"
+  },
+  {
+    "lang": "Cornish",
+    "n": 59,
+    "txt": "Teg os ta"
+  },
+  {
+    "lang": "Manx",
+    "n": 59,
+    "txt": "T'ou aalin"
+  },
+  {
+    "lang": "Asturian",
+    "n": 63,
+    "txt": "Yes perguapa"
+  },
+  {
+    "lang": "Aragonese",
+    "n": 63,
+    "txt": "Yes bien polida"
+  },
+  {
+    "lang": "Romansh",
+    "n": 63,
+    "txt": "Ti es fitg bella"
+  },
+  {
+    "lang": "Friulian",
+    "n": 63,
+    "txt": "Tu sês une vore biele"
+  },
+  {
+    "lang": "Ligurian",
+    "n": 59,
+    "txt": "Ti t'ê pròpio bèlla"
+  },
+  {
+    "lang": "Piedmontese",
+    "n": 59,
+    "txt": "It ses bin bela"
+  },
+  {
+    "lang": "Lombard",
+    "n": 63,
+    "txt": "Te seet propi bèla"
+  },
+  {
+    "lang": "Silesian",
+    "n": 59,
+    "txt": "Jeżeś piykno"
+  },
+  {
+    "lang": "Kashubian",
+    "n": 59,
+    "txt": "Të jes snôżô"
+  },
+  {
+    "lang": "Tatar",
+    "n": 74,
+    "txt": "Син бик матур"
+  },
+  {
+    "lang": "Bashkir",
+    "n": 66,
+    "txt": "Һин бик матур"
+  },
+  {
+    "lang": "Chuvash",
+    "n": 63,
+    "txt": "Эсӗ питӗ хитре"
+  },
+  {
+    "lang": "Chechen",
+    "n": 66,
+    "txt": "Хьо чIогIа хаза ю"
+  },
+  {
+    "lang": "Yakut",
+    "n": 63,
+    "txt": "Эн олус кэрэҕин"
+  },
+  {
+    "lang": "Buryat",
+    "n": 59,
+    "txt": "Ши ехэ гоёш"
+  },
+  {
+    "lang": "Udmurt",
+    "n": 59,
+    "txt": "Тон туж чебер"
+  },
+  {
+    "lang": "Komi",
+    "n": 59,
+    "txt": "Тэ зэв мича"
+  },
+  {
+    "lang": "Mari",
+    "n": 59,
+    "txt": "Тый пеш мотор улат"
+  },
+  {
+    "lang": "Ossetian",
+    "n": 59,
+    "txt": "Ды тынг рæсугъд дæ"
+  },
+  {
+    "lang": "Abkhaz",
+    "n": 55,
+    "txt": "Уара даара уҧшӡоуп"
+  },
+  {
+    "lang": "Avar",
+    "n": 55,
+    "txt": "Мун цIакъ берцинай йиго"
+  },
+  {
+    "lang": "Uyghur",
+    "n": 74,
+    "txt": "سەن بەك چىرايلىق"
+  },
+  {
+    "lang": "Dari",
+    "n": 74,
+    "txt": "تو بسیار مقبول هستی"
+  },
+  {
+    "lang": "Balochi",
+    "n": 66,
+    "txt": "تو باز زیبا اِت"
+  },
+  {
+    "lang": "Saraiki",
+    "n": 70,
+    "txt": "توں بہوں سوہݨی ہیں"
+  },
+  {
+    "lang": "Sorani Kurdish",
+    "n": 70,
+    "txt": "تۆ زۆر جوانیت"
+  },
+  {
+    "lang": "Yiddish",
+    "n": 66,
+    "txt": "דו ביסט זייער שיין"
+  },
+  {
+    "lang": "Mizo",
+    "n": 70,
+    "txt": "I hmeltha lutuk"
+  },
+  {
+    "lang": "Khasi",
+    "n": 66,
+    "txt": "Pha bha briew shibun"
+  },
+  {
+    "lang": "Garo",
+    "n": 63,
+    "txt": "Na'a nambegipa"
+  },
+  {
+    "lang": "Bodo",
+    "n": 66,
+    "txt": "नों जोबोद समायना"
+  },
+  {
+    "lang": "Santali",
+    "n": 63,
+    "txt": "आम दो अडी मोंज गेया"
+  },
+  {
+    "lang": "Dzongkha",
+    "n": 63,
+    "txt": "ཁྱོད་གནམ་མེད་ས་མེད་མཛེས་པས"
+  }
+]
