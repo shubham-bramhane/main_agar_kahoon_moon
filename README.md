@@ -55,4 +55,4 @@ python export_reel.py --mode export --out main_agar_kahoon_moon_2k.mp4
 
 ## Connect
 
-Built by **Shubham Bramhane** — follow **[@shubham.devlog](https://www.instagram.com/shubham.devlog/)** on Instagram for more Python, Three.js & creative coding reels.
+Built by **Shubham Bramhane** — follow **[@shubham.devlog](https://www.instagram.com/shubham.devlog/)** on Instagram and **[@shubham.devlog](https://www.youtube.com/@shubham.devlog)** on YouTube for more Python, Three.js & creative coding reels.
